@@ -1,72 +1,6 @@
 {
-  "updatedAt": "2026-12-25T01:05:59.461Z",
+  "updatedAt": "2026-12-26T00:56:03.844Z",
   "matches": [
-    {
-      "area": {
-        "id": 2077,
-        "name": "Europe",
-        "code": "EUR",
-        "flag": "https://crests.football-data.org/EUR.svg"
-      },
-      "competition": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "code": "CL",
-        "type": "CUP",
-        "emblem": "https://crests.football-data.org/CL.png"
-      },
-      "season": {
-        "id": 2557,
-        "startDate": "2026-09-08",
-        "endDate": "2027-01-27",
-        "currentMatchday": 7,
-        "winner": null
-      },
-      "id": 575407,
-      "utcDate": "2026-11-25T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 5,
-      "stage": "LEAGUE_STAGE",
-      "group": null,
-      "lastUpdated": "2026-12-25T00:20:29Z",
-      "homeTeam": {
-        "id": 78,
-        "name": "Club Atlético de Madrid",
-        "shortName": "Atleti",
-        "tla": "ATL",
-        "crest": "https://crests.football-data.org/78.png"
-      },
-      "awayTeam": {
-        "id": 5720,
-        "name": "Viking FK",
-        "shortName": "Viking",
-        "tla": "VIK",
-        "crest": "https://crests.football-data.org/5720.png"
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 2,
-          "away": 0
-        },
-        "halfTime": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 17631,
-          "name": "Erik Lambrechts",
-          "type": "REFEREE",
-          "nationality": "Belgium"
-        }
-      ]
-    },
     {
       "area": {
         "id": 2224,
@@ -94,7 +28,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 285,
         "name": "Elche CF",
@@ -160,7 +94,7 @@
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -226,7 +160,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -292,7 +226,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:29Z",
+      "lastUpdated": "2026-12-26T00:20:26Z",
       "homeTeam": {
         "id": 674,
         "name": "PSV",
@@ -358,7 +292,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -424,7 +358,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 558,
         "name": "RC Celta de Vigo",
@@ -490,7 +424,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 87,
         "name": "Rayo Vallecano de Madrid",
@@ -549,7 +483,7 @@
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -608,7 +542,7 @@
       "matchday": 20,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -667,7 +601,7 @@
       "matchday": 7,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:29Z",
+      "lastUpdated": "2026-12-26T00:20:26Z",
       "homeTeam": {
         "id": 5721,
         "name": "FK Bodø/Glimt",
@@ -726,7 +660,7 @@
       "matchday": 21,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -785,7 +719,7 @@
       "matchday": 8,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:29Z",
+      "lastUpdated": "2026-12-26T00:20:26Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -844,7 +778,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -903,7 +837,7 @@
       "matchday": 24,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 79,
         "name": "CA Osasuna",
@@ -962,7 +896,7 @@
       "matchday": 25,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1021,7 +955,7 @@
       "matchday": 26,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 84,
         "name": "Málaga CF",
@@ -1080,7 +1014,7 @@
       "matchday": 27,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1139,7 +1073,7 @@
       "matchday": 28,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 5335,
         "name": "Real Racing Club de Santander",
@@ -1198,7 +1132,7 @@
       "matchday": 29,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1257,7 +1191,7 @@
       "matchday": 30,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -1316,7 +1250,7 @@
       "matchday": 31,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1375,7 +1309,7 @@
       "matchday": 32,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1434,7 +1368,7 @@
       "matchday": 33,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 94,
         "name": "Villarreal CF",
@@ -1493,7 +1427,7 @@
       "matchday": 34,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1552,7 +1486,7 @@
       "matchday": 35,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 95,
         "name": "Valencia CF",
@@ -1611,7 +1545,7 @@
       "matchday": 36,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1670,7 +1604,7 @@
       "matchday": 37,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -1729,7 +1663,7 @@
       "matchday": 38,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-25T00:20:30Z",
+      "lastUpdated": "2026-12-26T00:20:27Z",
       "homeTeam": {
         "id": 90,
         "name": "Real Betis Balompié",
